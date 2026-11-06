@@ -1,5 +1,3 @@
-package java;
-
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
@@ -7,7 +5,7 @@ import java.sql.SQLException;
 public class DBConnection {
     private static final String URL = "jdbc:mysql://localhost:3306/EmployeePayrollDB";
     private static final String USER = "root";
-    private static final String PASSWORD = "your_mysql_password"; // change here
+    private static final String PASSWORD = "Mango!River72#Cloud"; // CHANGE TO YOUR REAL PASSWORD
 
     static {
         try {
